@@ -75,3 +75,4 @@ Sidechain routing is exposed on the compressor and multiband modules and works w
 Vienna Symphonic Library and Vienna Suite Pro are trademarks of Vienna Symphonic Library GmbH. Plugin formats VST3 and AAX are property of their respective owners. This page is an informational release summary and is not affiliated with or endorsed by the vendor.
 
 <!-- m:2af1e8f994 -->
+
